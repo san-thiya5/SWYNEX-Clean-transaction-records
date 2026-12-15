@@ -1,0 +1,8 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned
+SYNTH-001,2026-06-01,North,Office,2,100,60.00,0
+SYNTH-002,2026-06-01,North,Office,-3,100,60.00,0
+SYNTH-003,2026-06-01,East,Home,2,0,40.00,0
+SYNTH-004,2026-02-30,West,Electronics,1,120,70.00,0
+SYNTH-005,2026-06-01,South,Accessories,2,80,50.00,2
+SYNTH-001,2026-06-02,North,Office,5,100,60.00,0
+SYNTH-007,2026-06-01,North,Office,2,100,60.00,0

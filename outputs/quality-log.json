@@ -1,0 +1,33 @@
+{
+  "input_file": "retail-sales-raw.csv",
+  "raw_row_count": 525,
+  "exact_duplicate_count": 25,
+  "deduplicated_row_count": 500,
+  "accepted_row_count": 483,
+  "quarantined_row_count": 17,
+  "accepted_non_returned_count": 444,
+  "accepted_returned_count": 39,
+  "category_trimmed_count": 8,
+  "category_case_normalized_count": 8,
+  "region_normalized_count": 0,
+  "quarantine_reason_counts": {
+    "invalid_date": 10,
+    "missing_unit_price": 8
+  },
+  "accepted_by_category": {
+    "Accessories": 113,
+    "Electronics": 129,
+    "Home": 125,
+    "Office": 116
+  },
+  "accepted_by_region": {
+    "East": 137,
+    "North": 126,
+    "South": 113,
+    "West": 107
+  },
+  "non_returned_revenue": "699180.00",
+  "non_returned_cost": "454517.12",
+  "non_returned_profit": "244662.88",
+  "reconciliation_balanced": true
+}

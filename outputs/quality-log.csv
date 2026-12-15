@@ -1,0 +1,16 @@
+metric,value,notes
+raw_row_count,525,Total data records in raw input
+exact_duplicate_count,25,Exact duplicate rows removed (first copy kept)
+deduplicated_row_count,500,Unique rows after exact duplicate removal
+accepted_row_count,483,Valid clean records written to retail-sales-clean.csv
+accepted_non_returned_count,444,Valid records with returned=0
+accepted_returned_count,39,Valid records with returned=1 (revenue/cost/profit set to 0.00)
+quarantined_row_count,17,"Unique deduplicated rows failing date, price, or constraint checks"
+quarantine_invalid_date,10,Deduplicated rows with invalid ISO date
+quarantine_missing_unit_price,8,Deduplicated rows with missing unit_price
+category_trimmed_count,8,Accepted rows with trailing/leading whitespace trimmed in category
+category_case_normalized_count,8,Accepted rows title-cased in category
+non_returned_revenue,699180.00,Sum of quantity * unit_price for valid non-returned orders
+non_returned_cost,454517.12,Sum of quantity * unit_cost for valid non-returned orders
+non_returned_profit,244662.88,Total gross profit (revenue - cost) for valid non-returned orders
+reconciliation_balanced,True,accepted + quarantined + duplicates == raw_row_count
